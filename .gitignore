@@ -1,0 +1,9 @@
+*.json
+*.log
+*.pdf
+bin/
+*.png
+obj/
+*.resx
+*.bin
+.vs/
